@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /cards/
+Disallow: /manage/
+Disallow: /api/
+
+Sitemap: https://kasane-fuda.yhay81.com/sitemap.xml
